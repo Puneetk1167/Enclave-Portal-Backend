@@ -1,0 +1,20 @@
+2026-07-08 12:38:40 [ERROR] MongoDB Connection Failed : querySrv ECONNREFUSED _mongodb._tcp.employees.zpbty9y.mongodb.net
+2026-07-08 12:39:49 [ERROR] MongoDB Connection Failed : querySrv ECONNREFUSED _mongodb._tcp.employees.zpbty9y.mongodb.net
+2026-07-08 12:47:35 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:47:44 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:48:32 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:48:53 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:51:05 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:52:42 [INFO] MongoDB Connected : ac-dhkkynf-shard-00-01.zpbty9y.mongodb.net
+2026-07-08 12:52:42 [INFO] Server running on http://localhost:4000
+2026-07-08 12:53:45 [HTTP] ::1 - - [08/Jul/2026:07:23:45 +0000] "GET /api/admin/contacts HTTP/1.1" 200 36 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+2026-07-08 12:53:45 [HTTP] ::1 - - [08/Jul/2026:07:23:45 +0000] "GET /api/admin/contacts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+2026-07-08 12:54:17 [HTTP] ::1 - - [08/Jul/2026:07:24:17 +0000] "POST /api/contact HTTP/1.1" 400 207 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+2026-07-08 12:54:42 [INFO] New contact submitted by lunar@gmail.com
+2026-07-08 12:54:42 [HTTP] ::1 - - [08/Jul/2026:07:24:42 +0000] "POST /api/contact HTTP/1.1" 201 300 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+2026-07-08 12:54:44 [HTTP] ::1 - - [08/Jul/2026:07:24:44 +0000] "GET /api/admin/contacts HTTP/1.1" 200 260 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+2026-07-08 12:54:44 [HTTP] ::1 - - [08/Jul/2026:07:24:44 +0000] "GET /api/admin/contacts HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+2026-07-08 12:56:22 [INFO] MongoDB Connected : ac-dhkkynf-shard-00-02.zpbty9y.mongodb.net
+2026-07-08 12:56:22 [INFO] Server running on http://localhost:4000
+2026-07-08 12:56:24 [INFO] MongoDB Connected : ac-dhkkynf-shard-00-00.zpbty9y.mongodb.net
+2026-07-08 12:56:24 [INFO] Server running on http://localhost:4000

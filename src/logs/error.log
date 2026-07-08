@@ -1,0 +1,7 @@
+2026-07-08 12:38:40 [ERROR] MongoDB Connection Failed : querySrv ECONNREFUSED _mongodb._tcp.employees.zpbty9y.mongodb.net
+2026-07-08 12:39:49 [ERROR] MongoDB Connection Failed : querySrv ECONNREFUSED _mongodb._tcp.employees.zpbty9y.mongodb.net
+2026-07-08 12:47:35 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:47:44 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:48:32 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:48:53 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
+2026-07-08 12:51:05 [ERROR] MongoDB Connection Failed : bad auth : authentication failed
