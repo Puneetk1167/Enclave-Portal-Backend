@@ -25,7 +25,7 @@ const allowedOrigins = [
   process.env.CLIENT_URL || "http://localhost:5173",
   "http://localhost:5173",
   "https://enclave-portal-backend-1-3tap.onrender.com"
-];
+].map(url => url.replace(/\/$/, ""));
 
 app.use(
   cors({
